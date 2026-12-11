@@ -238,13 +238,16 @@ function Page() {
             <h1 className="text-3xl mb-6 font-bold text-cyan-400">About Me</h1>
             <div className="space-y-4 text-zinc-300">
               <p className="leading-relaxed">
-                <span className="text-cyan-400 font-semibold">Cybersecurity Engineer</span> passionate about how AI and automation reshape modern SOCs.
+                <span className="text-cyan-400 font-semibold">Final year cybersecurity engineering student</span> passionate about how AI and automation reshape modern SOCs.
               </p>
               <p className="leading-relaxed">
                 Certified in <span className="text-cyan-400 font-semibold">CompTIA Security+ &amp; SC-200</span>, I specialize in building intelligent systems that enhance detection, response, and decision-making in security operations.
               </p>
               <p className="leading-relaxed">
-                My key interests include <span className="text-cyan-400 font-semibold">Incident Response</span>, <span className="text-cyan-400 font-semibold">Digital Forensics</span>, <span className="text-cyan-400 font-semibold">GRC</span>, and <span className="text-cyan-400 font-semibold">AI-driven Threat Analysis</span>.
+                My key interests include <span className="text-cyan-400 font-semibold">Incident Response</span>, <span className="text-cyan-400 font-semibold">AI Security</span>, <span className="text-cyan-400 font-semibold">Digital Forensics</span>, <span className="text-cyan-400 font-semibold">GRC</span>, and <span className="text-cyan-400 font-semibold">AI-driven Threat Analysis</span>.
+              </p>
+              <p className="leading-relaxed">
+                I&apos;m currently looking for a <span className="text-cyan-400 font-semibold">4-month internship (February – May 2027)</span> in AI-driven security operations. If you have an opportunity or a lead, I&apos;d love to hear from you.
               </p>
               <p className="leading-relaxed">
                 I value innovation, continuous learning, and bridging the gap between human expertise and machine intelligence. Let&apos;s build the next generation of <span className="text-cyan-400 font-semibold">smarter, faster, and autonomous security operations</span>.
